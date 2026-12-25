@@ -88,6 +88,8 @@ Now, for \( \!\left( i,j,k \right) \) permutations of \( \!\left( 1,2,3 \right) 
 \]
 which we have by Clairaut's theorem, \( \partial^{2}\rho / \partial x_{l}\partial x_{m} = \partial^{2}\rho / \partial x_{m}\partial x_{l} \) and \( \epsilon_{ilm} = -\epsilon_{iml} \). Therefore the surviving terms cancel, leaving \( \!\left[ \nabla \times \nabla \rho \right]_{i} = 0 \); by arbitrary choice of \( i \) we establish \( \nabla \times \nabla \rho = \pmb{0} \).
 
+\vspace{12pt}
+
 % QUESTION 7
 \qs{2.7}{Using indicial notation, show that \( \pmb{a} \times \!\left( \pmb{b} \times \pmb{c} \right) = \!\left( \pmb{a} \cdot \pmb{c} \right)\pmb{b} - \!\left( \pmb{a} \cdot \pmb{b} \right)\pmb{c} \). [\textit{Hint}: Call \( \pmb{d} \equiv \pmb{b} \times \pmb{c} \). Then \( \!\left( \pmb{a} \times \pmb{d} \right)\cdot\pmb{e}_{m} = \epsilon_{pqm}a_{p}\epsilon_{ijq}b_{i}c_{j} \). Using (2.19), show that \( \!\left( \pmb{a} \times \pmb{d} \right) \cdot \pmb{e}_{m} = \!\left( \pmb{a} \cdot \pmb{c} \right)\pmb{b} \cdot \pmb{e}_{m} - \!\left( \pmb{a} \cdot \pmb{b} \right)\pmb{c} \cdot \pmb{e}_{m} \).]}
 
@@ -124,6 +126,8 @@ Using these insights, sum over all index values in each identity to derive
 	\epsilon_{pqr}\epsilon_{pqr} & = \abs{\epsilon_{pqr}} = \lvert S_3 \rvert = 6 \\ 	       \epsilon_{pqi}\epsilon_{pqj} & = 2 \delta_{ij}
 \end{align*}
 where \( \lvert S_3 \rvert = 3! \) is the cardinality of \( S_{3} \), the symmetric group of permutations of \( \!\left\{ 1,2,3 \right\} \).
+
+\vspace{12pt}
 
 % QUESTION 10
 \qs{2.10}{Show that \( \pmb{C} \cdot \pmb{C}^{\textsc{T}} = \pmb{C}^{\textsc{T}} \cdot \pmb{C} = \pmb{\delta} \), where \( \pmb{C} \) is the direction cosine matrix and \( \pmb{\delta} \) is the matrix of the Kronecker delta. Any matrix obeying such a relationship is called an \textit{orthogonal matrix} because it represents transformation of one set of orthogonal axes into another.}
@@ -280,7 +284,7 @@ The first term of the text's form of \( I_{3} \) is the \( \!\left( 1/3 \right)A
 \end{align*}
 which takes us to the text's form of \( I_{3} \). At long last, we have proven that every term of \( I_{3} \) is invariant under transformation, and thus \( I'_{3} = I_{3} \).
 
-\newpage
+\vspace{12pt}
 
 % QUESTION 13
 \qs{2.13}{Show that \( \delta_{ij} \) is an isotropic tensor. That is, show that \( \delta'_{ij} = \delta_{ij} \) under rotation of the coordinate system. [\textit{Hint}: Use the transformation rule (2.12) and the results of Exercise 2.10.]}
@@ -1243,7 +1247,6 @@ Lastly, since \( V \) can be any arbitrary volume, by continuity of the integran
 	Observe that the \( u^{2}_{\phi} / R \) is the centripetal acceleration term as it points inward towards the origin along the \( R \)-axis. The second of the unusual terms, \( u_{R}u_{\phi} / R \), can be thought of as the part of the radial velocity that is directed azimuthally as the fluid parcel moves. Conceptually, this is an angular momentum conservation term, which we will explore more in later chapters.
 \end{enumerate}
 
-\newpage
 % QUESTION 2
 \qs{3.2}{Consider Cartesian coordinates (as given in Exercise 3.1) and spherical polar coordinates \( \!\left( r,\theta,\phi \right) \) having the same origin (see Figure 3.3d). Here coordinates and unit vectors are related by: \( r = \sqrt{x^{2} + y^{2} + z^{2}} \), \( \theta = \tan^{-1}\!\left(\sqrt{x^{2} + y^{2}} / z\right) \), and \( \phi = \tan^{-1}\!\left(y/x\right) \); and \( \pmb{e}_{r} = \pmb{e}_{x}\cos\!\left(\phi\right)\sin\!\left(\theta\right) + \pmb{e}_{y}\sin\!\left(\phi\right)\sin\!\left(\theta\right) + \pmb{e}_{z}\cos\!\left(\theta\right) \), \(  \pmb{e}_{\theta} = \pmb{e}_{x}\cos\!\left(\phi\right)\cos\!\left(\theta\right) + \pmb{e}_{y}\sin\!\left(\phi\right)\cos\!\left(\theta\right) - \pmb{e}_{z}\sin\!\left(\theta\right) \), and \( \pmb{e}_{\phi} = -\pmb{e}_{x}\sin\!\left(\phi\right) + \pmb{e}_{y}\cos\!\left(\phi\right) \). In the spherical polar coordinate system, determine the following items. [This exercise requires mathematical patience.]
 \begin{enumerate}[label=(\alph*)]
@@ -1421,6 +1424,8 @@ which are precisely the components to the gradient operator in spherical polar c
 		\pmb{u} \cdot \nabla = u_{r}\frac{\partial }{\partial r} + \frac{u_{\theta}}{r}\frac{\partial }{\partial \theta} + \frac{u_{\phi}}{r \sin\!\left(\theta\right)}\frac{\partial }{\partial \phi}
 	\]
 \end{enumerate}
+
+\newpage
 
 % QUESTION 3
 \qs{3.3}{In a steady two-dimensional flow, Cartesian-component particle trajectories are given by: \( x \!\left( t \right) = r_{0}\cos\!\left(\gamma \!\left( t - t_{0} \right) + \theta_{0} \right) \) and \( y \!\left( t \right) = r_{0}\sin\!\left(\gamma \!\left( t - t_{0} \right) + \theta_{0} \right) \) where \( r_{0} = \sqrt{x^{2}_{0} + y^{2}_{0}} \) and \( \theta_{0} = \tan^{-1}\!\left(y_{0} / x_{0}\right) \).
